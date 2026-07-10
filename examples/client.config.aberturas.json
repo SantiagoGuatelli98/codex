@@ -1,0 +1,143 @@
+{
+  "businessName": "Aberturas FAR",
+  "industry": "Aberturas de aluminio y cerramientos",
+  "slogan": "Aberturas a medida para hogares luminosos, seguros y modernos.",
+  "shortDescription": "Fabricamos e instalamos ventanas, puertas y cerramientos de aluminio para viviendas, locales y obras pequeñas, con terminaciones prolijas y atención personalizada.",
+  "benefits": [
+    {
+      "title": "Medidas exactas",
+      "description": "Relevamos cada espacio para fabricar piezas que calcen bien y eviten filtraciones o ajustes improvisados."
+    },
+    {
+      "title": "Materiales resistentes",
+      "description": "Trabajamos con perfilería de aluminio pensada para durar, mantener su apariencia y facilitar el mantenimiento."
+    },
+    {
+      "title": "Instalación prolija",
+      "description": "Coordinamos la entrega y colocación para que la obra avance sin sorpresas ni demoras innecesarias."
+    }
+  ],
+  "services": [
+    {
+      "title": "Ventanas de aluminio",
+      "description": "Modelos corredizos, batientes y paños fijos fabricados a medida."
+    },
+    {
+      "title": "Puertas y frentes",
+      "description": "Soluciones para accesos, locales y divisiones interiores con buena presencia visual."
+    },
+    {
+      "title": "Cerramientos",
+      "description": "Cerramientos para galerías, quinchos y espacios exteriores que necesitan más protección."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Cumplieron con las medidas y la instalación quedó muy prolija. La casa cambió por completo.",
+      "author": "Laura M.",
+      "role": "Cliente residencial"
+    },
+    {
+      "quote": "Nos ayudaron a resolver las aberturas del local rápido y con buena comunicación.",
+      "author": "Diego R.",
+      "role": "Comerciante"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Casa moderna con grandes aberturas de vidrio",
+      "title": "Aberturas residenciales"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Interior luminoso con ventanales amplios",
+      "title": "Espacios más luminosos"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Ambiente moderno con cerramiento de vidrio",
+      "title": "Cerramientos modernos"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Trabajan con medidas personalizadas?",
+      "answer": "Sí. Relevamos el espacio y fabricamos cada abertura según las medidas reales del proyecto."
+    },
+    {
+      "question": "¿Incluyen instalación?",
+      "answer": "Sí. Podemos cotizar fabricación e instalación para entregar una solución completa."
+    },
+    {
+      "question": "¿Puedo pedir presupuesto por WhatsApp?",
+      "answer": "Sí. Podés enviar medidas aproximadas, fotos del espacio y la zona de instalación para recibir una primera orientación."
+    }
+  ],
+  "contact": {
+    "phone": "+54 9 11 5555-1234",
+    "email": "hola@aberturasfar.com",
+    "address": "Buenos Aires, Argentina",
+    "hours": "Lunes a viernes de 9 a 18 h"
+  },
+  "whatsapp": {
+    "number": "5491155551234",
+    "message": "Hola, quiero consultar por aberturas a medida."
+  },
+  "instagram": {
+    "handle": "@aberturasfar",
+    "url": "https://instagram.com/aberturasfar"
+  },
+  "colors": {
+    "background": "#f7f3ec",
+    "surface": "#fffaf2",
+    "text": "#1d2521",
+    "muted": "#66706a",
+    "primary": "#176b5d",
+    "primaryText": "#ffffff",
+    "accent": "#d99532",
+    "border": "#ddd3c4"
+  },
+  "typography": {
+    "heading": "Georgia, 'Times New Roman', serif",
+    "body": "'Trebuchet MS', Verdana, sans-serif"
+  },
+  "seo": {
+    "title": "Aberturas FAR | Aberturas de aluminio a medida",
+    "description": "Fabricación e instalación de aberturas de aluminio, puertas, ventanas y cerramientos a medida para hogares, locales y obras pequeñas."
+  },
+  "ui": {
+    "badge": "Fabricación e instalación",
+    "primaryCta": "Pedir presupuesto",
+    "secondaryCta": "Ver trabajos",
+    "nav": {
+      "benefits": "Beneficios",
+      "services": "Servicios",
+      "gallery": "Galería",
+      "faq": "Preguntas"
+    },
+    "sectionTitles": {
+      "benefits": "Por qué elegirnos",
+      "services": "Soluciones para tu proyecto",
+      "testimonials": "Clientes que confiaron",
+      "gallery": "Trabajos y referencias",
+      "faq": "Preguntas frecuentes",
+      "contact": "Consultá por tu proyecto"
+    },
+    "sectionDescriptions": {
+      "benefits": "Una landing clara necesita explicar rápido por qué el negocio es confiable y qué problema resuelve.",
+      "services": "El cliente puede adaptar esta sección según sus servicios principales.",
+      "gallery": "Las imágenes ayudan a mostrar calidad, estilo y confianza antes del primer contacto.",
+      "contact": "Compartí medidas, fotos o una idea general para preparar una primera orientación."
+    },
+    "contactLabels": {
+      "phone": "Teléfono",
+      "email": "Email",
+      "address": "Zona",
+      "hours": "Horario",
+      "instagram": "Instagram"
+    },
+    "footerText": "Diseño web configurable para presentar servicios y captar consultas."
+  }
+}
+

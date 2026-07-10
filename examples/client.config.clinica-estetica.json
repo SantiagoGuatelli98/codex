@@ -1,0 +1,143 @@
+{
+  "businessName": "Clínica Aura",
+  "industry": "Medicina estética y bienestar facial",
+  "slogan": "Tratamientos estéticos con criterio profesional y resultados naturales.",
+  "shortDescription": "Ofrecemos tratamientos faciales y corporales personalizados, con evaluación previa, seguimiento cercano y tecnología seleccionada para cada necesidad.",
+  "benefits": [
+    {
+      "title": "Evaluación personalizada",
+      "description": "Antes de recomendar un tratamiento, analizamos objetivos, piel, antecedentes y expectativas."
+    },
+    {
+      "title": "Resultados naturales",
+      "description": "Priorizamos cambios armónicos, progresivos y coherentes con la identidad de cada persona."
+    },
+    {
+      "title": "Atención profesional",
+      "description": "Cada procedimiento se realiza con protocolos claros, higiene cuidada y acompañamiento posterior."
+    }
+  ],
+  "services": [
+    {
+      "title": "Limpieza facial profunda",
+      "description": "Tratamiento para renovar la piel, mejorar textura y preparar el rostro para rutinas posteriores."
+    },
+    {
+      "title": "Rejuvenecimiento facial",
+      "description": "Opciones no invasivas para mejorar luminosidad, firmeza y aspecto general de la piel."
+    },
+    {
+      "title": "Modelado corporal",
+      "description": "Sesiones orientadas a mejorar contorno, textura y bienestar corporal según cada caso."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Me explicaron todo con claridad y el tratamiento fue muy cuidado. Me sentí acompañada desde el inicio.",
+      "author": "Camila A.",
+      "role": "Tratamiento facial"
+    },
+    {
+      "quote": "Buscaba un cambio natural y entendieron perfecto lo que quería.",
+      "author": "Sofía L.",
+      "role": "Consulta estética"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Tratamiento facial profesional en clínica estética",
+      "title": "Cuidado facial"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Productos y rutina de cuidado de la piel",
+      "title": "Bienestar y piel"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Espacio de atención estética luminoso y profesional",
+      "title": "Atención personalizada"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito evaluación antes del tratamiento?",
+      "answer": "Sí. La evaluación permite elegir una opción adecuada y definir expectativas realistas."
+    },
+    {
+      "question": "¿Los tratamientos son invasivos?",
+      "answer": "Depende del servicio. La landing puede aclarar cuáles son no invasivos y cuáles requieren indicación profesional."
+    },
+    {
+      "question": "¿Cómo reservo un turno?",
+      "answer": "Podés escribir por WhatsApp o Instagram para coordinar una primera consulta."
+    }
+  ],
+  "contact": {
+    "phone": "+54 9 11 5555-3333",
+    "email": "turnos@clinicaaura.com",
+    "address": "Palermo, Buenos Aires",
+    "hours": "Lunes a sábado de 10 a 19 h"
+  },
+  "whatsapp": {
+    "number": "5491155553333",
+    "message": "Hola, quiero consultar por tratamientos estéticos."
+  },
+  "instagram": {
+    "handle": "@clinicaaura",
+    "url": "https://instagram.com/clinicaaura"
+  },
+  "colors": {
+    "background": "#f8f4f0",
+    "surface": "#ffffff",
+    "text": "#282326",
+    "muted": "#766b70",
+    "primary": "#9a4f67",
+    "primaryText": "#ffffff",
+    "accent": "#c9957a",
+    "border": "#eadbd7"
+  },
+  "typography": {
+    "heading": "Georgia, 'Times New Roman', serif",
+    "body": "'Trebuchet MS', Verdana, sans-serif"
+  },
+  "seo": {
+    "title": "Clínica Aura | Medicina estética y bienestar facial",
+    "description": "Tratamientos estéticos personalizados para cuidado facial, rejuvenecimiento y bienestar corporal con atención profesional."
+  },
+  "ui": {
+    "badge": "Medicina estética",
+    "primaryCta": "Reservar consulta",
+    "secondaryCta": "Ver tratamientos",
+    "nav": {
+      "benefits": "Enfoque",
+      "services": "Tratamientos",
+      "gallery": "Galería",
+      "faq": "Preguntas"
+    },
+    "sectionTitles": {
+      "benefits": "Cuidado con criterio profesional",
+      "services": "Tratamientos destacados",
+      "testimonials": "Experiencias reales",
+      "gallery": "Un espacio pensado para cuidarte",
+      "faq": "Preguntas frecuentes",
+      "contact": "Reservá tu primera consulta"
+    },
+    "sectionDescriptions": {
+      "benefits": "La landing debe transmitir confianza, claridad y una promesa realista.",
+      "services": "Presentá los tratamientos principales sin saturar al visitante con información técnica.",
+      "gallery": "Las imágenes comunican ambiente, higiene, cercanía y estilo de atención.",
+      "contact": "Contanos qué tratamiento te interesa y coordinamos una evaluación inicial."
+    },
+    "contactLabels": {
+      "phone": "Teléfono",
+      "email": "Email",
+      "address": "Ubicación",
+      "hours": "Horario",
+      "instagram": "Instagram"
+    },
+    "footerText": "Landing configurable para clínicas, consultorios y servicios profesionales."
+  }
+}
+

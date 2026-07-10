@@ -1,0 +1,143 @@
+{
+  "businessName": "Estudio Norte Arquitectura",
+  "industry": "Arquitectura residencial y reformas",
+  "slogan": "Diseñamos espacios cálidos, funcionales y pensados para la vida real.",
+  "shortDescription": "Acompañamos proyectos de vivienda, reformas y ampliaciones desde la idea inicial hasta una propuesta clara de diseño, materiales y distribución.",
+  "benefits": [
+    {
+      "title": "Diseño personalizado",
+      "description": "Cada propuesta parte del estilo de vida, presupuesto y prioridades reales de cada cliente."
+    },
+    {
+      "title": "Proceso ordenado",
+      "description": "Definimos etapas claras para que el proyecto avance con decisiones simples y bien documentadas."
+    },
+    {
+      "title": "Mirada estética y práctica",
+      "description": "Buscamos espacios lindos, pero también cómodos, mantenibles y coherentes con el uso diario."
+    }
+  ],
+  "services": [
+    {
+      "title": "Proyecto de vivienda",
+      "description": "Diseño integral para casas nuevas, ampliaciones y renovaciones residenciales."
+    },
+    {
+      "title": "Reformas interiores",
+      "description": "Rediseño de cocinas, livings, baños y espacios de trabajo en casa."
+    },
+    {
+      "title": "Asesoría de diseño",
+      "description": "Revisión de ideas, distribución, paleta de materiales y criterios de iluminación."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Nos ayudaron a ordenar una reforma que no sabíamos por dónde empezar. El resultado quedó muy nuestro.",
+      "author": "Marina P.",
+      "role": "Reforma residencial"
+    },
+    {
+      "quote": "La propuesta fue clara desde el primer encuentro y pudimos tomar decisiones con confianza.",
+      "author": "Julián S.",
+      "role": "Proyecto de ampliación"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Interior residencial moderno con tonos naturales",
+      "title": "Interiores residenciales"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Comedor moderno diseñado con madera y luz natural",
+      "title": "Diseño cálido"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Sala de estar moderna con diseño arquitectónico",
+      "title": "Espacios funcionales"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo consultar si todavía no tengo terreno o medidas definitivas?",
+      "answer": "Sí. Podemos empezar con una asesoría inicial para ordenar necesidades, prioridades y próximos pasos."
+    },
+    {
+      "question": "¿Trabajan reformas parciales?",
+      "answer": "Sí. También desarrollamos propuestas para ambientes puntuales o mejoras por etapas."
+    },
+    {
+      "question": "¿Entregan referencias visuales?",
+      "answer": "Sí. Incluimos criterios estéticos y referencias para facilitar decisiones de diseño y materiales."
+    }
+  ],
+  "contact": {
+    "phone": "+54 9 11 5555-2222",
+    "email": "hola@estudionorte.ar",
+    "address": "CABA y zona norte",
+    "hours": "Atención con cita previa"
+  },
+  "whatsapp": {
+    "number": "5491155552222",
+    "message": "Hola, quiero consultar por un proyecto de arquitectura."
+  },
+  "instagram": {
+    "handle": "@estudionortearq",
+    "url": "https://instagram.com/estudionortearq"
+  },
+  "colors": {
+    "background": "#f3efe7",
+    "surface": "#fffdf8",
+    "text": "#25231f",
+    "muted": "#756f66",
+    "primary": "#7a5a3a",
+    "primaryText": "#ffffff",
+    "accent": "#2f6f73",
+    "border": "#ded2c3"
+  },
+  "typography": {
+    "heading": "Georgia, 'Times New Roman', serif",
+    "body": "'Trebuchet MS', Verdana, sans-serif"
+  },
+  "seo": {
+    "title": "Estudio Norte Arquitectura | Proyectos residenciales y reformas",
+    "description": "Estudio de arquitectura especializado en viviendas, reformas interiores y asesoría de diseño para espacios cálidos y funcionales."
+  },
+  "ui": {
+    "badge": "Arquitectura residencial",
+    "primaryCta": "Agendar consulta",
+    "secondaryCta": "Ver proyectos",
+    "nav": {
+      "benefits": "Enfoque",
+      "services": "Servicios",
+      "gallery": "Proyectos",
+      "faq": "Preguntas"
+    },
+    "sectionTitles": {
+      "benefits": "Una forma clara de proyectar",
+      "services": "Cómo podemos ayudarte",
+      "testimonials": "Experiencias de clientes",
+      "gallery": "Referencias de estilo",
+      "faq": "Preguntas frecuentes",
+      "contact": "Contanos tu idea"
+    },
+    "sectionDescriptions": {
+      "benefits": "El proceso combina criterio estético, escucha y decisiones prácticas.",
+      "services": "Cada servicio puede adaptarse a una etapa específica del proyecto.",
+      "gallery": "La galería permite mostrar estilo, confianza y tipo de trabajos deseados.",
+      "contact": "Compartí en qué etapa estás y qué espacio querés transformar."
+    },
+    "contactLabels": {
+      "phone": "Teléfono",
+      "email": "Email",
+      "address": "Zona",
+      "hours": "Horario",
+      "instagram": "Instagram"
+    },
+    "footerText": "Landing configurable para estudios profesionales y servicios de diseño."
+  }
+}
+

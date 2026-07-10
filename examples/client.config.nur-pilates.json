@@ -1,0 +1,135 @@
+{
+  "businessName": "NUR Pilates",
+  "industry": "Pilates Reformer y bienestar",
+  "slogan": "Movimiento, energia y calma en Lomas de Zamora.",
+  "shortDescription": "Clases de Pilates Reformer para moverte mejor, ganar fuerza y reconectar con tu cuerpo en un estudio calido, guiado y facil de reservar por WhatsApp.",
+  "benefits": [
+    {
+      "title": "Empeza sin experiencia",
+      "description": "La clase acompana tu ritmo desde el primer dia, con indicaciones claras para que puedas sentirte comoda y segura."
+    },
+    {
+      "title": "Entrenamiento consciente",
+      "description": "Trabajo de fuerza, postura, movilidad y respiracion en una practica cuidada, sin perder el foco en el bienestar."
+    },
+    {
+      "title": "Reserva simple",
+      "description": "Consultas horarios disponibles y coordinas tu clase directo por WhatsApp o Instagram, sin vueltas."
+    }
+  ],
+  "services": [
+    {
+      "title": "Pilates Reformer",
+      "description": "Clases guiadas en camilla reformer para fortalecer, elongar y mejorar la postura con movimientos controlados."
+    },
+    {
+      "title": "Primeras clases",
+      "description": "Una propuesta clara para quienes quieren empezar Pilates y necesitan acompanamiento desde cero."
+    },
+    {
+      "title": "Pilates & Brunch",
+      "description": "Experiencias especiales para compartir movimiento, energia y un momento distinto en comunidad."
+    }
+  ],
+  "testimonials": [],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Clase de entrenamiento consciente en sala luminosa",
+      "title": "Movimiento guiado"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Persona realizando ejercicio de movilidad sobre mat",
+      "title": "Fuerza y movilidad"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Practica de bienestar y elongacion",
+      "title": "Bienestar en comunidad"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Nunca hice Pilates, puedo empezar?",
+      "answer": "Si. La idea es que puedas arrancar aunque no tengas experiencia previa, con una clase guiada y adaptada a tu ritmo."
+    },
+    {
+      "question": "Como reservo una clase?",
+      "answer": "Podes escribir por WhatsApp o Instagram para consultar horarios, disponibilidad y coordinar tu primera clase."
+    },
+    {
+      "question": "Que tengo que llevar?",
+      "answer": "Ropa comoda, medias aptas para la clase y agua. Si es tu primera vez, tambien podes preguntar antes de ir."
+    },
+    {
+      "question": "Donde queda el estudio?",
+      "answer": "El estudio esta en Av. Hipolito Yrigoyen 9792, Lomas de Zamora."
+    }
+  ],
+  "contact": {
+    "phone": "+54 9 11 7061-5700",
+    "email": "Reservas por WhatsApp o Instagram",
+    "address": "Av. Hipolito Yrigoyen 9792, Lomas de Zamora",
+    "hours": "Consultar horarios disponibles"
+  },
+  "whatsapp": {
+    "number": "5491170615700",
+    "message": "Hola NUR Pilates, quiero consultar horarios para una clase."
+  },
+  "instagram": {
+    "handle": "@nurpilateslomas",
+    "url": "https://www.instagram.com/nurpilateslomas/"
+  },
+  "colors": {
+    "background": "#f6f0ea",
+    "surface": "#fffaf5",
+    "text": "#24312b",
+    "muted": "#6b746e",
+    "primary": "#597568",
+    "primaryText": "#fffaf5",
+    "accent": "#c9785f",
+    "border": "#e2d4c8"
+  },
+  "typography": {
+    "heading": "'Cormorant Garamond', Georgia, 'Times New Roman', serif",
+    "body": "'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif"
+  },
+  "seo": {
+    "title": "NUR Pilates Lomas | Pilates Reformer en Lomas de Zamora",
+    "description": "Demo de landing para NUR Pilates: clases de Pilates Reformer, primeras clases y reservas por WhatsApp en Lomas de Zamora."
+  },
+  "ui": {
+    "badge": "Pilates Reformer en Lomas",
+    "primaryCta": "Reservar clase",
+    "secondaryCta": "Ver el estudio",
+    "nav": {
+      "benefits": "Experiencia",
+      "services": "Clases",
+      "gallery": "Estudio",
+      "faq": "Dudas"
+    },
+    "sectionTitles": {
+      "benefits": "Una clase pensada para que vuelvas a tu cuerpo",
+      "services": "Formas de empezar en NUR",
+      "testimonials": "Alumnas de NUR",
+      "gallery": "Un espacio para moverte mejor",
+      "faq": "Preguntas antes de reservar",
+      "contact": "Consulta horarios y reserva tu clase"
+    },
+    "sectionDescriptions": {
+      "benefits": "La landing pone el foco en lo que una alumna necesita sentir antes de escribir: confianza, claridad y una reserva facil.",
+      "services": "Una estructura simple para presentar las clases principales y convertir visitas del Instagram en consultas reales.",
+      "gallery": "Imagenes de referencia para transmitir calma, movimiento y cercania hasta sumar fotos reales del estudio.",
+      "contact": "Escribi por WhatsApp para consultar disponibilidad y coordinar tu primera clase en Lomas de Zamora."
+    },
+    "contactLabels": {
+      "phone": "WhatsApp",
+      "email": "Reservas",
+      "address": "Direccion",
+      "hours": "Horarios",
+      "instagram": "Instagram"
+    },
+    "footerText": "Demo web para convertir visitas de Instagram en reservas por WhatsApp."
+  }
+}
